@@ -1,0 +1,3 @@
+package esaipnetwork;
+
+@license(LGPL);
